@@ -55,7 +55,7 @@ This line of research has several aims. First, it seeks to examine what it means
 1. Wong, S. S., Wan, A. L., & Lew, Z. (2025). Is "Good vibes only" really good? Investigating perceptions of toxic positivity on social media. *New Media & Society*. Advance online publication. [[view]](/articles/WongWanLew2025_ToxicPositivity.pdf){:target="_blank"}
 
 1. Lew, Z., & Looi, J. (2026). Disclosing Vulnerability on Social Media: Effects on Perceived Authenticity and Interpersonal Attraction. *Computers in Human Behavior*, *181*, 108986. 
-[[view]](https://www.sciencedirect.com/science/article/pii/S074756322600083X){:target="_blank"}
+[[view]](/articles/LewLooi2026 DisclosingVulnerability.pdf){:target="_blank"}
 
 1. Lew, Z., & Looi, J. (2025). Protective self-presentation for audiences with interdependent self-construals on ephemeral platforms: The case of humblebragging. *Media Psychology*, *28*(6), 789-816. [[view]](/articles/LewLooi2025_ProtectiveSelfPresentation.pdf){:target="_blank"}
 
