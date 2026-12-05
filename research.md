@@ -48,11 +48,11 @@ This line of research has several aims. First, it seeks to examine what it means
 
 ## Publications
 
+1. Wong, S. S., Wan, A. L., & Lew, Z. (2026). Is "Good vibes only" really good? Investigating perceptions of toxic positivity on social media. *New Media & Society*, *28*(11), 6209-6240. [[view]](/articles/WongWanLew2026_ToxicPositivity.pdf){:target="_blank"}
+
 1. Lew, Z., Low, J., & Mar, Y. (2026). Clarifying the role of authenticity in online self-effects: Examining authentic cognition and authentic self-expression. *Journal of Computer-Mediated Communication*, *31*(5), zmag023. [[view]](/articles/LewLowMar2026_authenticity.pdf){:target="_blank"}
 
 1. Lew, Z., & Yee, A. Z. (2026). The awareness, acceptance, and appreciation of transience in the domain of eudaimonic media experiences. *New Media & Society*, *28*(1), 76-98. [[view]](/articles/LewYee2026_MonoNoAware.pdf){:target="_blank"}
-
-1. Wong, S. S., Wan, A. L., & Lew, Z. (2025). Is "Good vibes only" really good? Investigating perceptions of toxic positivity on social media. *New Media & Society*. Advance online publication. [[view]](/articles/WongWanLew2025_ToxicPositivity.pdf){:target="_blank"}
 
 1. Lew, Z., & Looi, J. (2026). Disclosing Vulnerability on Social Media: Effects on Perceived Authenticity and Interpersonal Attraction. *Computers in Human Behavior*, *181*, 108986. 
 [[view]](/articles/LewLooi2026_DisclosingVulnerability.pdf){:target="_blank"}
